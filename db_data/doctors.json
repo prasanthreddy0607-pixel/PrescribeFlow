@@ -1,0 +1,368 @@
+[
+  {
+    "id": "d1",
+    "name": "Dr. Sarah Jenkins",
+    "email": "sarah.jenkins@example.com",
+    "phone": "555-0122",
+    "specialization": "Cardiology",
+    "experience": 12,
+    "consultationFee": 150,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "availableSlots": [
+      "09:00 AM",
+      "10:00 AM",
+      "11:00 AM",
+      "02:00 PM",
+      "03:00 PM",
+      "04:00 PM"
+    ],
+    "rating": 4.9,
+    "avatar": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=150",
+    "availableToday": true,
+    "onlineConsultation": true,
+    "totalConsultations": 124,
+    "subscriptionPlan": "featured",
+    "reviews": [
+      {
+        "patientName": "John Doe",
+        "rating": 5,
+        "text": "Exceptional specialist. Very careful monitoring of my BP results.",
+        "date": "2026-06-14"
+      },
+      {
+        "patientName": "Clara Oswald",
+        "rating": 5,
+        "text": "Extremely professional and patient with my heart health questions.",
+        "date": "2026-06-10"
+      }
+    ],
+    "verificationStatus": "verified",
+    "medicalLicenseNumber": "KMC-12345",
+    "clinicAddress": "Jenkins Cardiac Care, 100 Feet Rd, Indiranagar, Bengaluru",
+    "locationCoordinates": {
+      "lat": 12.9716,
+      "lng": 77.5946
+    },
+    "isVacationMode": false,
+    "weeklyRecurringHours": {
+      "Monday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Tuesday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Wednesday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Thursday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Friday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Saturday": {
+        "start": "09:00 AM",
+        "end": "01:00 PM"
+      },
+      "Sunday": null
+    }
+  },
+  {
+    "id": "d2",
+    "name": "Dr. Michael Chen",
+    "email": "michael.chen@example.com",
+    "phone": "555-0155",
+    "specialization": "Dermatology",
+    "experience": 8,
+    "consultationFee": 120,
+    "availableDays": [
+      "Monday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "availableSlots": [
+      "09:30 AM",
+      "10:30 AM",
+      "11:30 AM",
+      "02:30 PM",
+      "03:30 PM",
+      "05:00 PM"
+    ],
+    "rating": 4.8,
+    "avatar": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=150",
+    "availableToday": false,
+    "onlineConsultation": true,
+    "totalConsultations": 82,
+    "subscriptionPlan": "free",
+    "reviews": [
+      {
+        "patientName": "Samantha Cruz",
+        "rating": 4,
+        "text": "He solved my clinical eczema issues. Very precise and knowledgeable.",
+        "date": "2026-06-05"
+      }
+    ],
+    "verificationStatus": "verified",
+    "medicalLicenseNumber": "KMC-67890",
+    "clinicAddress": "Chen Skin & Hair Clinic, Richmond Town, Bengaluru",
+    "locationCoordinates": {
+      "lat": 12.9562,
+      "lng": 77.6226
+    },
+    "isVacationMode": false,
+    "weeklyRecurringHours": {
+      "Monday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Tuesday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Wednesday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Thursday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Friday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Saturday": {
+        "start": "09:00 AM",
+        "end": "01:00 PM"
+      },
+      "Sunday": null
+    }
+  },
+  {
+    "id": "d3",
+    "name": "Dr. Elena Rostova",
+    "email": "elena.rostova@example.com",
+    "phone": "555-0188",
+    "specialization": "Pediatrics",
+    "experience": 15,
+    "consultationFee": 130,
+    "availableDays": [
+      "Tuesday",
+      "Wednesday",
+      "Friday"
+    ],
+    "availableSlots": [
+      "09:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "01:00 PM",
+      "02:00 PM",
+      "03:30 PM"
+    ],
+    "rating": 4.97,
+    "avatar": "/assets/elena_rostova.png",
+    "availableToday": true,
+    "onlineConsultation": true,
+    "totalConsultations": 210,
+    "subscriptionPlan": "premium",
+    "reviews": [
+      {
+        "patientName": "Alice Smith",
+        "rating": 5,
+        "text": "Wonderful and sweet pediatrician. My kids love her sessions!",
+        "date": "2026-06-12"
+      }
+    ],
+    "verificationStatus": "verified",
+    "medicalLicenseNumber": "KMC-54321",
+    "clinicAddress": "Rostova Pediatric Wellness, Bellandur, Bengaluru",
+    "locationCoordinates": {
+      "lat": 12.9279,
+      "lng": 77.6833
+    },
+    "isVacationMode": false,
+    "weeklyRecurringHours": {
+      "Monday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Tuesday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Wednesday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Thursday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Friday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Saturday": {
+        "start": "09:00 AM",
+        "end": "01:00 PM"
+      },
+      "Sunday": null
+    }
+  },
+  {
+    "id": "d4",
+    "name": "Dr. Amit Patel",
+    "email": "amit.patel@example.com",
+    "phone": "555-0211",
+    "specialization": "Neurology",
+    "experience": 10,
+    "consultationFee": 160,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "availableSlots": [
+      "10:00 AM",
+      "11:00 AM",
+      "03:00 PM",
+      "04:00 PM",
+      "05:00 PM"
+    ],
+    "rating": 4.75,
+    "avatar": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&q=80&w=150",
+    "availableToday": false,
+    "onlineConsultation": false,
+    "totalConsultations": 56,
+    "subscriptionPlan": "premium",
+    "reviews": [
+      {
+        "patientName": "Robert Vance",
+        "rating": 4.5,
+        "text": "Provides exceptional mental coordination tips. Highly disciplined doctor.",
+        "date": "2026-05-28"
+      }
+    ],
+    "verificationStatus": "verified",
+    "medicalLicenseNumber": "KMC-11223",
+    "clinicAddress": "Patel Brain & Nerve Center, Koramangala 5th Block, Bengaluru",
+    "locationCoordinates": {
+      "lat": 12.9345,
+      "lng": 77.6101
+    },
+    "isVacationMode": false,
+    "weeklyRecurringHours": {
+      "Monday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Tuesday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Wednesday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Thursday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Friday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Saturday": {
+        "start": "09:00 AM",
+        "end": "01:00 PM"
+      },
+      "Sunday": null
+    }
+  },
+  {
+    "id": "d5",
+    "name": "Dr. Sophia Martinez",
+    "email": "sophia.martinez@example.com",
+    "phone": "555-0233",
+    "specialization": "General Medicine",
+    "experience": 6,
+    "consultationFee": 90,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "availableSlots": [
+      "08:00 AM",
+      "09:00 AM",
+      "10:00 AM",
+      "11:00 AM",
+      "12:00 PM",
+      "02:00 PM",
+      "03:00 PM",
+      "04:00 PM"
+    ],
+    "rating": 4.85,
+    "avatar": "https://images.unsplash.com/photo-1527613426441-4da17471b66d?auto=format&fit=crop&q=80&w=150",
+    "availableToday": true,
+    "onlineConsultation": true,
+    "totalConsultations": 304,
+    "subscriptionPlan": "featured",
+    "reviews": [
+      {
+        "patientName": "Alice Smith",
+        "rating": 5,
+        "text": "Warm and professional consultations. Quick to respond.",
+        "date": "2026-06-15"
+      }
+    ],
+    "verificationStatus": "verified",
+    "medicalLicenseNumber": "KMC-44556",
+    "clinicAddress": "Martinez Family Practice, HAL 3rd Stage, Bengaluru",
+    "locationCoordinates": {
+      "lat": 12.9782,
+      "lng": 77.6412
+    },
+    "isVacationMode": false,
+    "weeklyRecurringHours": {
+      "Monday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Tuesday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Wednesday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Thursday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Friday": {
+        "start": "09:00 AM",
+        "end": "05:00 PM"
+      },
+      "Saturday": {
+        "start": "09:00 AM",
+        "end": "01:00 PM"
+      },
+      "Sunday": null
+    }
+  }
+]

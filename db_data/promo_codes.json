@@ -1,0 +1,20 @@
+[
+  {
+    "id": "promo-1",
+    "code": "HEALTHY20",
+    "discountPercent": 20,
+    "description": "20% off seasonal consults",
+    "expiryDate": "2026-12-31",
+    "isFirstConsultOnly": false,
+    "isActive": true
+  },
+  {
+    "id": "promo-2",
+    "code": "NEWPATIENT50",
+    "discountPercent": 50,
+    "description": "50% off your booking as a first-time patient",
+    "expiryDate": "2026-09-30",
+    "isFirstConsultOnly": true,
+    "isActive": true
+  }
+]

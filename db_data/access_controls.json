@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ac-1",
+    "patientId": "p1",
+    "doctorId": "d1",
+    "permissionLevel": "Full Access",
+    "grantedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "ac-2",
+    "patientId": "p1",
+    "doctorId": "d2",
+    "permissionLevel": "Read Only",
+    "grantedAt": "2026-01-01T00:00:00Z"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "med-1",
+    "patientId": "p1",
+    "name": "Metformin Hydrochloride",
+    "dosage": "500mg",
+    "frequency": "Twice a day (With Morning & Night Meals)",
+    "startDate": "2025-05-18",
+    "endDate": "2026-11-18",
+    "prescribingDoctor": "Dr. Sarah Jenkins",
+    "status": "active",
+    "createdAt": "2025-05-18T15:00:00Z"
+  },
+  {
+    "id": "med-2",
+    "patientId": "p1",
+    "name": "Telmisartan BP Guard",
+    "dosage": "40mg",
+    "frequency": "Once a day (Morning)",
+    "startDate": "2026-03-12",
+    "endDate": "2026-09-12",
+    "prescribingDoctor": "Dr. Sarah Jenkins",
+    "status": "active",
+    "createdAt": "2026-03-12T10:30:00Z"
+  }
+]

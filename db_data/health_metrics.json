@@ -1,0 +1,79 @@
+[
+  {
+    "id": "met-4bl3b7rht",
+    "patientId": "p1",
+    "date": "2026-06-15",
+    "systolicBP": 120,
+    "diastolicBP": 80,
+    "bloodSugar": 95,
+    "weight": 72,
+    "height": 175,
+    "bmi": 23.51
+  },
+  {
+    "id": "met-sesha1e79",
+    "patientId": "p1",
+    "date": "2026-06-15",
+    "systolicBP": 120,
+    "diastolicBP": 80,
+    "bloodSugar": 95,
+    "weight": 72,
+    "height": 175,
+    "bmi": 23.51
+  },
+  {
+    "id": "met-f31pndzbk",
+    "patientId": "p1",
+    "date": "2026-06-15",
+    "systolicBP": 120,
+    "diastolicBP": 80,
+    "bloodSugar": 95,
+    "weight": 72,
+    "height": 175,
+    "bmi": 23.51
+  },
+  {
+    "id": "met-genqh7g0a",
+    "patientId": "p1",
+    "date": "2026-06-15",
+    "systolicBP": 120,
+    "diastolicBP": 80,
+    "bloodSugar": 95,
+    "weight": 72,
+    "height": 175,
+    "bmi": 23.51
+  },
+  {
+    "id": "met-lrsd26558",
+    "patientId": "p1",
+    "date": "2026-06-15",
+    "systolicBP": 120,
+    "diastolicBP": 80,
+    "bloodSugar": 95,
+    "weight": 72,
+    "height": 175,
+    "bmi": 23.51
+  },
+  {
+    "id": "met-hnfg640kt",
+    "patientId": "p1",
+    "date": "2026-06-15",
+    "systolicBP": 120,
+    "diastolicBP": 80,
+    "bloodSugar": 95,
+    "weight": 72,
+    "height": 175,
+    "bmi": 23.51
+  },
+  {
+    "id": "met-zlg3urekh",
+    "patientId": "p1",
+    "date": "2026-06-15",
+    "systolicBP": 120,
+    "diastolicBP": 80,
+    "bloodSugar": 95,
+    "weight": 72,
+    "height": 175,
+    "bmi": 23.51
+  }
+]

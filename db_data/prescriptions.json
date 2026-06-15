@@ -1,0 +1,134 @@
+[
+  {
+    "id": "pr1",
+    "appointmentId": "a1",
+    "patientId": "p1",
+    "patientName": "John Doe",
+    "patientEmail": "john.doe@example.com",
+    "doctorId": "d1",
+    "doctorName": "Dr. Sarah Jenkins",
+    "doctorSpecialization": "Cardiology",
+    "date": "2026-06-14",
+    "medications": [
+      {
+        "name": "Amlodipine",
+        "dosage": "5mg",
+        "frequency": "Once a day (Morning)",
+        "duration": "30 days"
+      },
+      {
+        "name": "Coenzyme Q10",
+        "dosage": "100mg",
+        "frequency": "Once a day (With dinner)",
+        "duration": "30 days"
+      }
+    ],
+    "notes": "Blood pressure is slightly elevated (135/85). Continue taking amlodipine daily. Avoid highly salted food, do 30 mins cardiovascular walks daily, and log BP morning and night.",
+    "createdAt": "2026-06-14T19:52:09.126Z"
+  },
+  {
+    "id": "pr-o6ohzwolu",
+    "appointmentId": "app-fwnmmf8az",
+    "patientId": "u-pqrdd8466",
+    "patientName": "Jane Test",
+    "patientEmail": "patient-91999988887777@sbx",
+    "doctorId": "d1",
+    "doctorName": "Dr. Sarah Jenkins",
+    "doctorSpecialization": "Cardiology",
+    "date": "2026-06-15",
+    "medications": [
+      {
+        "name": "Imitrex",
+        "dosage": "50mg",
+        "frequency": "Once at onset",
+        "duration": "10 days"
+      }
+    ],
+    "notes": "Migraine with aura",
+    "createdAt": "2026-06-15T19:02:12.789Z"
+  },
+  {
+    "id": "pr-ubzofde9v",
+    "appointmentId": "app-jjd4b8sy4",
+    "patientId": "u-qm597r515",
+    "patientName": "Jane Test",
+    "patientEmail": "patient-91999988883943@sbx",
+    "doctorId": "d1",
+    "doctorName": "Dr. Sarah Jenkins",
+    "doctorSpecialization": "Cardiology",
+    "date": "2026-06-15",
+    "medications": [
+      {
+        "name": "Imitrex",
+        "dosage": "50mg",
+        "frequency": "Once at onset",
+        "duration": "10 days"
+      }
+    ],
+    "notes": "Migraine with aura",
+    "createdAt": "2026-06-15T19:17:13.644Z"
+  },
+  {
+    "id": "pr-xubapkv4a",
+    "appointmentId": "app-3v6s7alt0",
+    "patientId": "u-1vn648x1g",
+    "patientName": "Jane Test",
+    "patientEmail": "patient-91999988886311@sbx",
+    "doctorId": "d1",
+    "doctorName": "Dr. Sarah Jenkins",
+    "doctorSpecialization": "Cardiology",
+    "date": "2026-06-15",
+    "medications": [
+      {
+        "name": "Imitrex",
+        "dosage": "50mg",
+        "frequency": "Once at onset",
+        "duration": "10 days"
+      }
+    ],
+    "notes": "Migraine with aura",
+    "createdAt": "2026-06-15T19:24:22.649Z"
+  },
+  {
+    "id": "pr-bzc9jbwt2",
+    "appointmentId": "app-iy0eeraik",
+    "patientId": "u-79fqqin6v",
+    "patientName": "Jane Test",
+    "patientEmail": "patient-91999988889894@sbx",
+    "doctorId": "d1",
+    "doctorName": "Dr. Sarah Jenkins",
+    "doctorSpecialization": "Cardiology",
+    "date": "2026-06-15",
+    "medications": [
+      {
+        "name": "Imitrex",
+        "dosage": "50mg",
+        "frequency": "Once at onset",
+        "duration": "10 days"
+      }
+    ],
+    "notes": "Migraine with aura",
+    "createdAt": "2026-06-15T19:24:39.313Z"
+  },
+  {
+    "id": "pr-w1ymyon83",
+    "appointmentId": "app-ai6rrfa3h",
+    "patientId": "u-zkf1ezw60",
+    "patientName": "Jane Test",
+    "patientEmail": "patient-91999988883762@sbx",
+    "doctorId": "d1",
+    "doctorName": "Dr. Sarah Jenkins",
+    "doctorSpecialization": "Cardiology",
+    "date": "2026-06-15",
+    "medications": [
+      {
+        "name": "Imitrex",
+        "dosage": "50mg",
+        "frequency": "Once at onset",
+        "duration": "10 days"
+      }
+    ],
+    "notes": "Migraine with aura",
+    "createdAt": "2026-06-15T19:25:57.136Z"
+  }
+]

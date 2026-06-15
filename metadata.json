@@ -1,0 +1,6 @@
+{
+  "name": "Healthcare Appointment Portal",
+  "description": "A comprehensive healthcare appointment booking system with patient registration, doctor search, appointment scheduling, live notifications, and prescriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "rem-1",
+    "patientId": "p1",
+    "medicineName": "Amlodipine",
+    "dosage": "5mg",
+    "frequency": "Daily (Morning)",
+    "timeOfDay": "08:00 AM",
+    "startDate": "2026-06-14",
+    "endDate": "2026-07-15",
+    "status": "active",
+    "takenCount": 2,
+    "missedCount": 1,
+    "history": [
+      {
+        "date": "2026-06-14",
+        "time": "08:05 AM",
+        "action": "taken"
+      },
+      {
+        "date": "2026-06-15",
+        "time": "08:12 AM",
+        "action": "taken"
+      }
+    ]
+  }
+]

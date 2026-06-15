@@ -1,0 +1,14 @@
+[
+  {
+    "id": "corp-1",
+    "companyName": "Acme Corporate",
+    "planName": "Gold Executive Health Plan",
+    "employeeCount": 45,
+    "maxEmployees": 100,
+    "packages": [
+      "Unlimited GP Chat",
+      "Semi-Annual Bloodwork Coverage",
+      "Premium Psychiatry Consults"
+    ]
+  }
+]

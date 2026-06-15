@@ -1,0 +1,12 @@
+[
+  {
+    "id": "surg-1",
+    "patientId": "p1",
+    "name": "Left Knee Arthroscopy",
+    "operator": "Dr. Allan James (Orthopedic surgeon)",
+    "date": "2024-09-10",
+    "description": "Arthroscopic excision of torn flap of the medial meniscus. Lavage of patellofemoral compartment.",
+    "indications": "Severe mechanical locking and knee effusion.",
+    "createdAt": "2024-09-10T12:00:00Z"
+  }
+]

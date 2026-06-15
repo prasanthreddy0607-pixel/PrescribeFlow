@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ep-p1",
+    "patientId": "p1",
+    "fullName": "John Doe",
+    "bloodGroup": "O Positive (O+)",
+    "allergies": [
+      "Sulfonamide Antibiotics (Critical)",
+      "Peanut Extracts (High)"
+    ],
+    "currentMedications": [
+      "Metformin Hydrochloride 500mg",
+      "Telmisartan BP Guard 40mg"
+    ],
+    "chronicDiseases": [
+      "Type 2 Diabetes Mellitus",
+      "Essential Hypertension"
+    ],
+    "emergencyContacts": [
+      {
+        "name": "Mary Doe",
+        "phone": "555-0188",
+        "relationship": "Spouse"
+      },
+      {
+        "name": "Robert Doe",
+        "phone": "555-0123",
+        "relationship": "Brother"
+      }
+    ],
+    "insuranceCompany": "Blue Shield Comprehensive Cover",
+    "insurancePolicyNo": "BS-88219-X0",
+    "existingConditions": [
+      "Mild intervertebral lumbar disc protrusion"
+    ],
+    "updatedAt": "2026-06-15T09:00:00Z"
+  }
+]

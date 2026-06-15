@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ha-1",
+    "patientId": "p1",
+    "reason": "Acute Left Meniscus tear and orthopedic surgery preparation",
+    "admissionDate": "2024-09-09",
+    "dischargeDate": "2024-09-11",
+    "department": "Orthopedic Surgery Unit",
+    "notes": "Routine surgical admission. Knee arthroscopic repair performed without critical complications. Discharged with walker support and pain medications.",
+    "createdAt": "2024-09-11T12:00:00Z"
+  }
+]

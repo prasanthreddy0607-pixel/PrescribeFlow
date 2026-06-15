@@ -1,0 +1,23 @@
+[
+  {
+    "id": "vac-1",
+    "patientId": "p1",
+    "name": "Tdap (Tetanus, Diphtheria, Pertussis) Booster",
+    "type": "Adult Booster",
+    "targetAgeOrDate": "Adults (Every 10 years)",
+    "dueDate": "2026-08-14",
+    "status": "upcoming",
+    "notes": "Protects against whooping cough, tetanus, and diphtheria."
+  },
+  {
+    "id": "vac-2",
+    "patientId": "p1",
+    "name": "Influenza (Flu) Vaccine",
+    "type": "Adult Booster",
+    "targetAgeOrDate": "Annual",
+    "dueDate": "2026-06-14",
+    "status": "completed",
+    "completedDate": "2026-06-14",
+    "notes": "Annual seasonal flu protection shots."
+  }
+]

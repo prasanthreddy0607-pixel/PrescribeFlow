@@ -1,0 +1,26 @@
+[
+  {
+    "id": "doc-1",
+    "patientId": "p1",
+    "uploadedBy": "d1",
+    "recordId": "mr-4",
+    "title": "Spinal Lumbar Resonance Scan Output.dicom",
+    "category": "Imaging Scan",
+    "fileName": "lumbar_spine_mri.dicom",
+    "fileType": "application/dicom",
+    "version": 1,
+    "createdAt": "2023-11-04T16:45:00Z"
+  },
+  {
+    "id": "doc-2",
+    "patientId": "p1",
+    "uploadedBy": "d1",
+    "recordId": "mr-1",
+    "title": "ECG Cardiac Rhythm Report.pdf",
+    "category": "Lab Report",
+    "fileName": "ecg_cardiac_rhythm_p1.pdf",
+    "fileType": "application/pdf",
+    "version": 1,
+    "createdAt": "2026-03-12T10:15:00Z"
+  }
+]

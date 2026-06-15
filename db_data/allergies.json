@@ -1,0 +1,20 @@
+[
+  {
+    "id": "all-1",
+    "patientId": "p1",
+    "type": "Drug",
+    "allergen": "Sulfonamide Antibiotics (Sulfa Drugs)",
+    "severity": "Critical",
+    "notes": "Triggers severe epidermal anaphylaxis and breathing complications.",
+    "createdAt": "2022-01-10T09:00:00Z"
+  },
+  {
+    "id": "all-2",
+    "patientId": "p1",
+    "type": "Food",
+    "allergen": "Peanut Extracts",
+    "severity": "High",
+    "notes": "Causes facial swelling, localized hives, and acute airway narrowing.",
+    "createdAt": "2022-01-10T09:00:00Z"
+  }
+]

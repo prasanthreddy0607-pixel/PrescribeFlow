@@ -1,0 +1,20 @@
+[
+  {
+    "id": "cc-1",
+    "patientId": "p1",
+    "conditionName": "Type 2 Diabetes Mellitus",
+    "diagnosisDate": "2025-05-18",
+    "severity": "Moderate",
+    "status": "managed",
+    "createdAt": "2025-05-18T15:00:00Z"
+  },
+  {
+    "id": "cc-2",
+    "patientId": "p1",
+    "conditionName": "Essential Hypertension",
+    "diagnosisDate": "2026-03-12",
+    "severity": "Mild",
+    "status": "managed",
+    "createdAt": "2026-03-12T10:30:00Z"
+  }
+]

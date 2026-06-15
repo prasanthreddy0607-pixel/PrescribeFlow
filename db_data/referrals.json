@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ref-p1",
+    "userId": "p1",
+    "code": "JOHNREF50",
+    "rewardPoints": 200,
+    "referredUsers": [
+      {
+        "name": "Sarah Miller",
+        "email": "sarah.m@example.com",
+        "date": "2026-06-14",
+        "status": "registered"
+      }
+    ]
+  },
+  {
+    "id": "ref-d1",
+    "userId": "d1",
+    "code": "SARAHMED",
+    "rewardPoints": 500,
+    "referredUsers": [
+      {
+        "name": "Dr. John Watson",
+        "email": "watson@example.com",
+        "date": "2026-06-11",
+        "status": "consulted"
+      }
+    ],
+    "commissionBalance": 1500
+  }
+]

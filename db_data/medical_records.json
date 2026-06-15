@@ -1,0 +1,92 @@
+[
+  {
+    "id": "mr-1",
+    "patientId": "p1",
+    "uploadedBy": "d1",
+    "recordType": "Consultation",
+    "title": "Cardiology Follow-up Consultation",
+    "diagnosis": "Mild Essential Hypertension",
+    "notes": "Patient is maintaining stable blood pressure. Heart rhythm regular. Recommended continuing daily amlodipine 5mg dosage and cardiovascular exercises.",
+    "tags": [
+      "Cardiology",
+      "Hypertension",
+      "Routine Checkup"
+    ],
+    "visibility": "Full Access",
+    "doctorId": "d1",
+    "appointmentId": "a1",
+    "createdAt": "2026-03-12T10:00:00Z",
+    "updatedAt": "2026-03-12T10:30:00Z"
+  },
+  {
+    "id": "mr-2",
+    "patientId": "p1",
+    "uploadedBy": "d1",
+    "recordType": "Chronic Disease",
+    "title": "Type 2 Diabetes mellitus diagnosis",
+    "diagnosis": "Type 2 Diabetes Mellitus",
+    "notes": "Patient presents with elevated HbA1c (7.2%). Started Metformin 500mg twice a day. Diet consultation recommended.",
+    "tags": [
+      "Endocrinology",
+      "Diabetes",
+      "Chronic Care"
+    ],
+    "visibility": "Full Access",
+    "doctorId": "d1",
+    "createdAt": "2025-05-18T14:30:00Z",
+    "updatedAt": "2025-05-18T15:00:00Z"
+  },
+  {
+    "id": "mr-3",
+    "patientId": "p1",
+    "uploadedBy": "d3",
+    "recordType": "Surgery",
+    "title": "Arthroscopic Left Knee Meniscus Surgery",
+    "diagnosis": "Torn Medial Meniscus",
+    "notes": "Arthroscopic repair completed successfully under general anesthesia. Post-op physiotherapy prescribed for 6 weeks.",
+    "tags": [
+      "Orthopedics",
+      "Surgery",
+      "Meniscus"
+    ],
+    "visibility": "Full Access",
+    "doctorId": "d3",
+    "createdAt": "2024-09-10T08:00:00Z",
+    "updatedAt": "2024-09-10T12:00:00Z"
+  },
+  {
+    "id": "mr-4",
+    "patientId": "p1",
+    "uploadedBy": "d1",
+    "recordType": "Imaging Scan",
+    "title": "Lumbar Spine MRI study",
+    "diagnosis": "L4-L5 Mild Disc Bulge",
+    "notes": "MRI scan reports moderate hydration loss of lumbar vertebrae. No critical spinal canal stenosis detected.",
+    "tags": [
+      "Radiology",
+      "MRI",
+      "Spine"
+    ],
+    "visibility": "Full Access",
+    "doctorId": "d1",
+    "createdAt": "2023-11-04T16:00:00Z",
+    "updatedAt": "2023-11-04T16:45:00Z"
+  },
+  {
+    "id": "mr-5",
+    "patientId": "p1",
+    "uploadedBy": "d5",
+    "recordType": "Vaccination",
+    "title": "Hepatitis B & Tetanus Vaccination Booster",
+    "notes": "Standard adult booster administered in left deltoid muscle.",
+    "tags": [
+      "Immunization",
+      "Booster",
+      "Routine"
+    ],
+    "visibility": "Full Access",
+    "doctorId": "d5",
+    "createdAt": "2022-07-22T11:15:00Z",
+    "updatedAt": "2022-07-22T11:15:00Z"
+  }
+]

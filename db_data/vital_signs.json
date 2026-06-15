@@ -1,0 +1,50 @@
+[
+  {
+    "id": "v-1",
+    "patientId": "p1",
+    "date": "2026-06-15",
+    "systolicBP": 128,
+    "diastolicBP": 82,
+    "bloodSugar": 105,
+    "weight": 78,
+    "height": 178,
+    "bmi": 24.6,
+    "cholesterol": 185,
+    "heartRate": 72,
+    "oxygenSaturation": 98,
+    "recordedBy": "d1",
+    "createdAt": "2026-06-15T09:00:00Z"
+  },
+  {
+    "id": "v-2",
+    "patientId": "p1",
+    "date": "2026-05-15",
+    "systolicBP": 132,
+    "diastolicBP": 86,
+    "bloodSugar": 112,
+    "weight": 79,
+    "height": 178,
+    "bmi": 24.9,
+    "cholesterol": 195,
+    "heartRate": 75,
+    "oxygenSaturation": 97,
+    "recordedBy": "d1",
+    "createdAt": "2026-05-15T11:00:00Z"
+  },
+  {
+    "id": "v-3",
+    "patientId": "p1",
+    "date": "2026-04-12",
+    "systolicBP": 135,
+    "diastolicBP": 85,
+    "bloodSugar": 120,
+    "weight": 80,
+    "height": 178,
+    "bmi": 25.2,
+    "cholesterol": 210,
+    "heartRate": 78,
+    "oxygenSaturation": 98,
+    "recordedBy": "d1",
+    "createdAt": "2026-04-12T14:00:00Z"
+  }
+]

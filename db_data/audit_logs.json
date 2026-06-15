@@ -1,0 +1,326 @@
+[
+  {
+    "id": "log-eagok9djv",
+    "userId": "u-uztpcq613",
+    "userEmail": "patient-91111122223333@sbx",
+    "userRole": "patient",
+    "action": "REGISTER",
+    "details": "Jane Doe created a new patient account.",
+    "createdAt": "2026-06-15T18:53:18.755Z"
+  },
+  {
+    "id": "log-yy87p8tz3",
+    "userId": "a1",
+    "userEmail": "admin@example.com",
+    "userRole": "admin",
+    "action": "LOGIN",
+    "details": "Admin Manager logged in successfully.",
+    "createdAt": "2026-06-15T19:02:12.415Z"
+  },
+  {
+    "id": "log-d6pcbvwds",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "LOGIN",
+    "details": "John Doe logged in successfully.",
+    "createdAt": "2026-06-15T19:02:12.495Z"
+  },
+  {
+    "id": "log-r8oqqgulp",
+    "userId": "u-pqrdd8466",
+    "userEmail": "patient-91999988887777@sbx",
+    "userRole": "patient",
+    "action": "REGISTER",
+    "details": "Jane Test created a new patient account.",
+    "createdAt": "2026-06-15T19:02:12.636Z"
+  },
+  {
+    "id": "log-uschbxjgz",
+    "userId": "d1",
+    "userEmail": "sarah.jenkins@example.com",
+    "userRole": "doctor",
+    "action": "LOGIN",
+    "details": "Dr. Sarah Jenkins logged in successfully.",
+    "createdAt": "2026-06-15T19:02:12.772Z"
+  },
+  {
+    "id": "log-s8xerqw0r",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "RECORD_HEALTH_METRIC",
+    "details": "Logged health metric: BMI 23.51.",
+    "createdAt": "2026-06-15T19:02:13.006Z"
+  },
+  {
+    "id": "log-f81zbdrpu",
+    "userId": "a1",
+    "userEmail": "admin@example.com",
+    "userRole": "admin",
+    "action": "LOGIN",
+    "details": "Admin Manager logged in successfully.",
+    "createdAt": "2026-06-15T19:13:42.918Z"
+  },
+  {
+    "id": "log-j4o58s3yr",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "LOGIN",
+    "details": "John Doe logged in successfully.",
+    "createdAt": "2026-06-15T19:13:43.122Z"
+  },
+  {
+    "id": "log-j0z7c3lbs",
+    "userId": "d1",
+    "userEmail": "sarah.jenkins@example.com",
+    "userRole": "doctor",
+    "action": "LOGIN",
+    "details": "Dr. Sarah Jenkins logged in successfully.",
+    "createdAt": "2026-06-15T19:13:43.324Z"
+  },
+  {
+    "id": "log-p9dbg8ibo",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "RECORD_HEALTH_METRIC",
+    "details": "Logged health metric: BMI 23.51.",
+    "createdAt": "2026-06-15T19:13:43.517Z"
+  },
+  {
+    "id": "log-pprag17ks",
+    "userId": "a1",
+    "userEmail": "admin@example.com",
+    "userRole": "admin",
+    "action": "LOGIN",
+    "details": "Admin Manager logged in successfully.",
+    "createdAt": "2026-06-15T19:16:45.506Z"
+  },
+  {
+    "id": "log-tzkivxxfk",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "LOGIN",
+    "details": "John Doe logged in successfully.",
+    "createdAt": "2026-06-15T19:16:45.601Z"
+  },
+  {
+    "id": "log-mq71csbqg",
+    "userId": "u-ihms6lbcn",
+    "userEmail": "patient-91999988888336@sbx",
+    "userRole": "patient",
+    "action": "REGISTER",
+    "details": "Jane Test created a new patient account.",
+    "createdAt": "2026-06-15T19:16:45.776Z"
+  },
+  {
+    "id": "log-ako6xxd7i",
+    "userId": "d1",
+    "userEmail": "sarah.jenkins@example.com",
+    "userRole": "doctor",
+    "action": "LOGIN",
+    "details": "Dr. Sarah Jenkins logged in successfully.",
+    "createdAt": "2026-06-15T19:16:45.908Z"
+  },
+  {
+    "id": "log-6nj0xqxep",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "RECORD_HEALTH_METRIC",
+    "details": "Logged health metric: BMI 23.51.",
+    "createdAt": "2026-06-15T19:16:46.154Z"
+  },
+  {
+    "id": "log-pa8dp0eas",
+    "userId": "a1",
+    "userEmail": "admin@example.com",
+    "userRole": "admin",
+    "action": "LOGIN",
+    "details": "Admin Manager logged in successfully.",
+    "createdAt": "2026-06-15T19:17:13.317Z"
+  },
+  {
+    "id": "log-r80fs5mui",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "LOGIN",
+    "details": "John Doe logged in successfully.",
+    "createdAt": "2026-06-15T19:17:13.409Z"
+  },
+  {
+    "id": "log-40sjlolsm",
+    "userId": "u-qm597r515",
+    "userEmail": "patient-91999988883943@sbx",
+    "userRole": "patient",
+    "action": "REGISTER",
+    "details": "Jane Test created a new patient account.",
+    "createdAt": "2026-06-15T19:17:13.503Z"
+  },
+  {
+    "id": "log-uxj4v9zzk",
+    "userId": "d1",
+    "userEmail": "sarah.jenkins@example.com",
+    "userRole": "doctor",
+    "action": "LOGIN",
+    "details": "Dr. Sarah Jenkins logged in successfully.",
+    "createdAt": "2026-06-15T19:17:13.616Z"
+  },
+  {
+    "id": "log-jywlvorww",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "RECORD_HEALTH_METRIC",
+    "details": "Logged health metric: BMI 23.51.",
+    "createdAt": "2026-06-15T19:17:13.901Z"
+  },
+  {
+    "id": "log-xddh5haek",
+    "userId": "a1",
+    "userEmail": "admin@example.com",
+    "userRole": "admin",
+    "action": "LOGIN",
+    "details": "Admin Manager logged in successfully.",
+    "createdAt": "2026-06-15T19:24:22.387Z"
+  },
+  {
+    "id": "log-f5fp8urs0",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "LOGIN",
+    "details": "John Doe logged in successfully.",
+    "createdAt": "2026-06-15T19:24:22.471Z"
+  },
+  {
+    "id": "log-2yy49pigr",
+    "userId": "u-1vn648x1g",
+    "userEmail": "patient-91999988886311@sbx",
+    "userRole": "patient",
+    "action": "REGISTER",
+    "details": "Jane Test created a new patient account.",
+    "createdAt": "2026-06-15T19:24:22.548Z"
+  },
+  {
+    "id": "log-cvp0csqmg",
+    "userId": "d1",
+    "userEmail": "sarah.jenkins@example.com",
+    "userRole": "doctor",
+    "action": "LOGIN",
+    "details": "Dr. Sarah Jenkins logged in successfully.",
+    "createdAt": "2026-06-15T19:24:22.638Z"
+  },
+  {
+    "id": "log-qab76r3g2",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "RECORD_HEALTH_METRIC",
+    "details": "Logged health metric: BMI 23.51.",
+    "createdAt": "2026-06-15T19:24:22.699Z"
+  },
+  {
+    "id": "log-9iz6gxam5",
+    "userId": "a1",
+    "userEmail": "admin@example.com",
+    "userRole": "admin",
+    "action": "LOGIN",
+    "details": "Admin Manager logged in successfully.",
+    "createdAt": "2026-06-15T19:24:38.991Z"
+  },
+  {
+    "id": "log-40meblex1",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "LOGIN",
+    "details": "John Doe logged in successfully.",
+    "createdAt": "2026-06-15T19:24:39.113Z"
+  },
+  {
+    "id": "log-pfjryn41j",
+    "userId": "u-79fqqin6v",
+    "userEmail": "patient-91999988889894@sbx",
+    "userRole": "patient",
+    "action": "REGISTER",
+    "details": "Jane Test created a new patient account.",
+    "createdAt": "2026-06-15T19:24:39.213Z"
+  },
+  {
+    "id": "log-kf12xfdva",
+    "userId": "d1",
+    "userEmail": "sarah.jenkins@example.com",
+    "userRole": "doctor",
+    "action": "LOGIN",
+    "details": "Dr. Sarah Jenkins logged in successfully.",
+    "createdAt": "2026-06-15T19:24:39.301Z"
+  },
+  {
+    "id": "log-khqhppfv5",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "RECORD_HEALTH_METRIC",
+    "details": "Logged health metric: BMI 23.51.",
+    "createdAt": "2026-06-15T19:24:39.364Z"
+  },
+  {
+    "id": "log-yorehsey9",
+    "userId": "a1",
+    "userEmail": "admin@example.com",
+    "userRole": "admin",
+    "action": "LOGIN",
+    "details": "Admin Manager logged in successfully.",
+    "createdAt": "2026-06-15T19:25:56.819Z"
+  },
+  {
+    "id": "log-wma5h9csu",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "LOGIN",
+    "details": "John Doe logged in successfully.",
+    "createdAt": "2026-06-15T19:25:56.899Z"
+  },
+  {
+    "id": "log-nimll1af6",
+    "userId": "u-zkf1ezw60",
+    "userEmail": "patient-91999988883762@sbx",
+    "userRole": "patient",
+    "action": "REGISTER",
+    "details": "Jane Test created a new patient account.",
+    "createdAt": "2026-06-15T19:25:57.029Z"
+  },
+  {
+    "id": "log-qvhfsjehz",
+    "userId": "d1",
+    "userEmail": "sarah.jenkins@example.com",
+    "userRole": "doctor",
+    "action": "LOGIN",
+    "details": "Dr. Sarah Jenkins logged in successfully.",
+    "createdAt": "2026-06-15T19:25:57.122Z"
+  },
+  {
+    "id": "log-var65quzf",
+    "userId": "p1",
+    "userEmail": "john.doe@example.com",
+    "userRole": "patient",
+    "action": "RECORD_HEALTH_METRIC",
+    "details": "Logged health metric: BMI 23.51.",
+    "createdAt": "2026-06-15T19:25:57.198Z"
+  },
+  {
+    "id": "log-e6p87ad7z",
+    "userId": "u-x7o3krz1l",
+    "userEmail": "patient-366680383868@sbx",
+    "userRole": "patient",
+    "action": "REGISTER",
+    "details": "revanth created a new patient account.",
+    "createdAt": "2026-06-15T20:57:15.756Z"
+  }
+]
